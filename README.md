@@ -41,7 +41,7 @@ O visitante pode digitar comandos de verdade depois (`help`, `contact`, `cv`).
 ### 2. Cards 3D com Tilt + Glassmorphism
 Projetos exibidos como cartões que **inclinam seguindo o mouse**, com efeito de vidro fosco. Combina o moderno (glass) com o tátil (tilt).
 
-### 3. Modo Dual: "Profissional" e "Caótico"
+### 3. Modo Dual: "Profissional" e "Caótico" definir se voce quer um profissional inovador e disruptivo, ou um profissional serio e alinhado corparativamente
 Um botão troca entre dois temas radicais:
 - **Profissional**: minimalista, sério, pra recrutadores.
 - **Caótico**: cores vibrantes, animações exageradas, pra mostrar personalidade.
